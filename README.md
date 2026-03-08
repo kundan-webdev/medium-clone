@@ -65,3 +65,57 @@ $ npm run dev
 
 <img src="./screenshots/screely-home-dark.png">
 <img src="./screenshots/screely-post-dark.png">
+
+## Frontend Implementation
+
+The frontend of this Medium Clone project is developed using **React.js** and **Tailwind CSS** to create a responsive and scalable user interface.
+
+Key frontend features include:
+
+- Responsive navigation bar
+- Article feed layout
+- User authentication UI
+- Reusable UI components
+- Mobile, tablet, and desktop responsiveness
+
+Component structure:
+
+client/src/components
+- Navbar
+- ArticleCard
+- Footer
+- UserProfile
+
+The frontend communicates with backend APIs to fetch and display articles and user data.
+
+---
+
+## Backend Overview
+
+The backend of the Medium Clone application is built using **Node.js, Express.js, and MongoDB**.
+
+Backend responsibilities include:
+
+- User authentication
+- Article creation and editing
+- Comment management
+- API endpoints for frontend communication
+- Database operations
+
+Example API endpoints:
+
+GET /api/articles  
+POST /api/articles  
+POST /api/auth/login  
+
+---
+
+## Future Improvements
+
+Possible enhancements for the project include:
+
+- Dark mode UI
+- Article recommendation system
+- Bookmark feature
+- User profile dashboard
+- Notification system
